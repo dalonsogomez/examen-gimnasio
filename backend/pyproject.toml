@@ -1,0 +1,21 @@
+[project]
+name = "gimnasio"
+version = "0.1.0"
+description = "Predicción del riesgo de baja de socios de un gimnasio"
+authors = [{ name = "Daniel Alonso Gomez" }]
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi>=0.166.0",
+    "joblib>=1.6.0",
+    "pandas>=3.1.2",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "scikit-learn>=1.9.1",
+    "uvicorn>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
